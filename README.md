@@ -7,21 +7,17 @@
 - React.js
 - Node.js
 - MongoDB
-- .NET Development
+- Ethical Hacking
 
 🚀 Current Project
 - Driver Database Management System (DMS)
 
 💻 Skills
-- C
-- C#
 - Java
 - Python
 - SQL
 - HTML
 - CSS
-- JavaScript
-- React
 
 📫 Connect with me
 
