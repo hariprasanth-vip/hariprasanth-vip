@@ -29,13 +29,11 @@ GitHub: https://github.com/hariprasanth-vip
 
 ### Tech Stack
 
-![My Skills](https://skillicons.dev/icons?i=c,cs,java,python,html,css,js,react,nodejs,mongodb,mysql,git,github,vscode)
+![My Skills](https://skillicons.dev/icons?i=java,python,html,css,js,react,nodejs,mongodb,mysql,git,github,vscode)
 
 ---
 
 ### GitHub Stats
-
-![Hari's GitHub stats](https://github-readme-stats.vercel.app/api?username=hariprasanth-vip&show_icons=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hariprasanth-vip&layout=compact)
 
@@ -44,8 +42,6 @@ GitHub: https://github.com/hariprasanth-vip
 ### Projects
 
 🔹 Driver Database Management System
-
-🔹 NOVA
 
 ---
 
